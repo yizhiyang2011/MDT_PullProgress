@@ -1,0 +1,9 @@
+## Interface: 120000
+## Title: MDT Pull Progress (M+进度增强)
+## Notes: 基于 Mythic Dungeon Tools 的大秘境当前拉怪进度监控与战复计数器
+## Author: Custom
+## Version: 1.1.0
+## Dependencies: MythicDungeonTools
+## SavedVariables: MDT_PullProgressDB
+
+MDT_PullProgress.lua
